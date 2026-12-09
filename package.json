@@ -40,7 +40,7 @@
 		"conventional-changelog-conventionalcommits": "^9.0.0",
 		"esbuild": "^0.28.1",
 		"esbuild-sass-plugin": "3.3.1",
-		"eslint": "9.39.4",
+		"eslint": "10.16.0",
 		"eslint-plugin-obsidianmd": "0.3.0",
 		"globals": "14.0.0",
 		"jiti": "2.6.1",
