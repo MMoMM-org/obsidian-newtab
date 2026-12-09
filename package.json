@@ -46,7 +46,7 @@
 		"jiti": "2.6.1",
 		"jsdom": "^26.1.0",
 		"sass-embedded": "^1.71.1",
-		"semantic-release": "^25.0.9",
+		"semantic-release": "^26.0.1",
 		"stylelint": "^16.0.0",
 		"stylelint-no-unsupported-browser-features": "^8.0.0",
 		"tslib": "2.4.0",
