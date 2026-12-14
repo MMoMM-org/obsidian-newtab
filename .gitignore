@@ -53,6 +53,7 @@ _archive/
 # Claude Code — ignore everything except the committed settings stub
 .claude/*
 !.claude/settings.json
+!.claude/.gitignore
 
 # Docker-based dev environment (deployed by ~/Kouzou/scripts/) — anchored to repo root
 /claude-docker/
