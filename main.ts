@@ -16,6 +16,7 @@ import {
 } from "src/Settings/Settings";
 import { normalizeStyleSettings } from "src/Settings/textStyles";
 import { setDebugLogging, debugLog } from "React/Utils/debug";
+import isTextField from "React/Utils/isTextField";
 import {
 	readBeautitabData,
 	isBeautitabEnabled,
@@ -234,10 +235,7 @@ export default class NewTabPlugin extends Plugin {
 		let attempts = 0;
 		const forwardKey = () => {
 			const el = activeDocument.activeElement;
-			if (
-				el instanceof HTMLInputElement ||
-				el instanceof HTMLTextAreaElement
-			) {
+			if (isTextField(el)) {
 				el.value = initialKey;
 				el.dispatchEvent(new InputEvent("input", { bubbles: true }));
 				try {
