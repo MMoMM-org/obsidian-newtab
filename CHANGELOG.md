@@ -1,3 +1,9 @@
+## [1.3.5](https://github.com/MMoMM-org/obsidian-newtab/compare/1.3.4...1.3.5) (2026-12-14)
+
+### Bug Fixes
+
+* **search:** forward the typed key in popout windows ([#82](https://github.com/MMoMM-org/obsidian-newtab/issues/82)) ([f4142f7](https://github.com/MMoMM-org/obsidian-newtab/commit/f4142f74ec7dccedeb5d2c215caed3936074fc8e)), closes [#63](https://github.com/MMoMM-org/obsidian-newtab/issues/63) [#81](https://github.com/MMoMM-org/obsidian-newtab/issues/81) [#81](https://github.com/MMoMM-org/obsidian-newtab/issues/81)
+
 ## [1.3.4](https://github.com/MMoMM-org/obsidian-newtab/compare/1.3.3...1.3.4) (2026-08-31)
 
 ### Bug Fixes
