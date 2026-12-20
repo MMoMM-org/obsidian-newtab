@@ -15,6 +15,13 @@ updates:
     commit-message:
       prefix: chore
       include: scope
+    # One pull request for all of github/codeql-action: Dependabot reads its
+    # parts (init, analyze, …) as separate dependencies, and one of them merged
+    # alone leaves the CodeQL steps on two versions, which fails the analysis.
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
   - package-ecosystem: npm
     directory: "/"
     schedule:
