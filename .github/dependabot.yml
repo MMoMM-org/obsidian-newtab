@@ -29,3 +29,15 @@ updates:
     commit-message:
       prefix: chore
       include: scope
+    # Majors that are toolchain decisions, not updates: minors and patches still come.
+    # @types/node follows the Node the code runs on (Obsidian's Electron for a
+    # plugin), not the newest Node; its majors add types that runtime lacks.
+    # typescript majors wait for typescript-eslint, whose peer range names the
+    # TypeScript it supports (TypeScript 7 could not install beside it).
+    ignore:
+      - dependency-name: "@types/node"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "typescript"
+        update-types:
+          - "version-update:semver-major"
