@@ -43,7 +43,7 @@
 		"eslint": "9.39.4",
 		"eslint-plugin-obsidianmd": "0.6.0",
 		"globals": "14.0.0",
-		"jiti": "2.6.1",
+		"jiti": "2.7.0",
 		"jsdom": "^26.1.0",
 		"sass-embedded": "^1.71.1",
 		"semantic-release": "^25.0.9",
